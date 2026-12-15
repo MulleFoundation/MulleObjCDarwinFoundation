@@ -64,3 +64,21 @@ export PROJECT_ASSET_DIR="asset"
 export MULLE_SDE_SUPPORTED_PLATFORMS="darwin"
 
 
+#
+#
+#
+export TEST_PROJECT_URL="/home/src/release/mulle-objc-0.40/MulleFoundation"
+
+
+#
+#
+#
+export TEST_PROJECT_NODETYPE="git"
+
+
+#
+#
+#
+export TEST_PROJECT_TAG=""
+
+
