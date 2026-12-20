@@ -28,6 +28,7 @@
       "src/reflect/_MulleObjCDarwinFoundation-provide.h"
    ],
    "dependencies" : {
-      "MulleFoundation/MulleObjCBSDFoundation": "*"
+      "MulleFoundation/MulleObjCBSDFoundation": "*",
+      "MulleFoundation/MulleObjCPosixFoundation": "*"
    }
 }
